@@ -150,14 +150,14 @@ The backend provides the following RESTful APIs:
 
 ## Features
 
-- ✅ Upload files (txt, jpg, png, json, pdf, doc, docx)
-- ✅ Download files
-- ✅ List all uploaded files
-- ✅ File type validation
-- ✅ File size limit (50MB)
-- ✅ AWS S3 cloud storage support
-- ✅ Local file storage fallback
-- ✅ Django admin panel for file management
+-  Upload files (txt, jpg, png, json, pdf, doc, docx)
+- Download files
+-  List all uploaded files
+-  File type validation
+-  File size limit (50MB)
+-  AWS S3 cloud storage support
+-  Local file storage fallback
+-  Django admin panel for file management
 
 ## Allowed File Types
 
